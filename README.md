@@ -4,6 +4,10 @@
 
 # arpspecter
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
+![Versão](https://img.shields.io/badge/vers%C3%A3o-5.2.5-cyan)
+
 Ferramenta de laboratório para estudar ARP/NDP spoofing na própria rede.
 Menu interativo, scan de hosts, modos `cut` e `sniff`, IPv4 e IPv6.
 
@@ -25,6 +29,20 @@ pip install scapy
 
 ```bash
 sudo python3 arpspecter.py
+```
+
+```
+══════════════════════════════════════════════════════════════════════════════
+║  ARPSPECTER v5.2.5 — ARP/NDP + iptables FORWARD (lab)
+║  (nenhuma interface selecionada)
+══════════════════════════════════════════════════════════════════════════════
+  [1] Detectar Interfaces e Placas de Rede
+  [2] Escanear a Rede Local
+  [3] Selecionar Alvo e Iniciar Ataque
+  [4] Ver Status da Sessão
+  [5] Sair
+══════════════════════════════════════════════════════════════════════════════
+Escolha:
 ```
 
 1. Detecta a interface
