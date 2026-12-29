@@ -39,18 +39,6 @@ Para limpar regras que sobraram de uma execução anterior:
 sudo python3 arpspecter.py --purge
 ```
 
-## watchdog
-
-`watchdog.py` roda em outro terminal, só observando. Ele registra
-mudanças de `ip_forward`, regras de DROP, vizinhos ARP/NDP e pacotes
-relevantes enquanto o arpspecter está ativo. Útil pra diagnosticar
-quando o efeito para depois de um tempo em algum dispositivo.
-
-```bash
-sudo python3 watchdog.py --iface wlan0 \
-  --target-ip 192.168.1.50 --target-mac aa:bb:cc:dd:ee:ff \
-  --gateway-ip 192.168.1.1 --gateway-mac 11:22:33:44:55:66
-```
 
 ## Notas
 
