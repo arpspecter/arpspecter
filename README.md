@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/63585_4_5322.jpg" alt="arpspecter" width="420">
+  <img src="assets/logo.jpg" alt="arpspecter" width="420">
 </p>
 
 # arpspecter
