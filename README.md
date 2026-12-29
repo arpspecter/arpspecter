@@ -4,6 +4,7 @@
 
 # arpspecter
 
+[![CI](https://github.com/arpspecter/arpspecter/actions/workflows/ci.yml/badge.svg)](https://github.com/arpspecter/arpspecter/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
 ![Versão](https://img.shields.io/badge/vers%C3%A3o-5.2.5-cyan)
