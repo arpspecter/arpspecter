@@ -34,19 +34,7 @@ pip install scapy
 sudo python3 arpspecter.py
 ```
 
-```
-══════════════════════════════════════════════════════════════════════════════
-║  ARPSPECTER v5.2.5 — ARP/NDP + iptables FORWARD (lab)
-║  (nenhuma interface selecionada)
-══════════════════════════════════════════════════════════════════════════════
-  [1] Detectar Interfaces e Placas de Rede
-  [2] Escanear a Rede Local
-  [3] Selecionar Alvo e Iniciar Ataque
-  [4] Ver Status da Sessão
-  [5] Sair
-══════════════════════════════════════════════════════════════════════════════
-Escolha:
-```
+![Menu do arpspecter no terminal](assets/terminal.png)
 
 1. Detecta a interface
 2. Escaneia a rede
