@@ -11,11 +11,12 @@
 
 [English](#english) · [Português](#arpspecter)
 
-Ferramenta de laboratório para estudar ARP/NDP spoofing na própria rede.
-Menu interativo, scan de hosts, modos `cut` e `sniff`, IPv4 e IPv6.
+Controle quem usa a sua rede: veja os dispositivos conectados, corte ou
+monitore um específico. Menu interativo, scan de hosts, modos `cut` e
+`sniff`, IPv4 e IPv6 — inclusive o IPv6 que as ferramentas antigas não
+alcançam.
 
-Feita pra rodar em ambiente controlado, com dispositivos seus. Não use
-em rede de terceiros.
+Use na sua rede, com dispositivos seus.
 
 ## Requisitos
 
@@ -60,11 +61,11 @@ sudo python3 arpspecter.py --purge
 
 ## English
 
-Lab tool for studying ARP/NDP spoofing on your own network. Interactive
-menu, host scanning, `cut` and `sniff` modes, IPv4 and IPv6.
+Control who uses your network: see the connected devices, cut or monitor
+a specific one. Interactive menu, host scanning, `cut` and `sniff` modes,
+IPv4 and IPv6 — including the IPv6 that older tools cannot reach.
 
-Built for a controlled environment, with your own devices. Do not use it
-on networks you do not own.
+For your own network and devices.
 
 ### Requirements
 
