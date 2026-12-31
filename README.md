@@ -18,6 +18,14 @@ alcançam.
 
 Use na sua rede, com dispositivos seus.
 
+## O que dá pra fazer
+
+- Ver os dispositivos da rede com IP, MAC, nome e fabricante
+- Cortar a internet de um aparelho específico
+- Monitorar o tráfego de um aparelho
+- Funciona em IPv4 e IPv6 ao mesmo tempo
+- Ao sair, restaura caches, regras e forwarding
+
 ## Requisitos
 
 - Linux
@@ -66,6 +74,14 @@ a specific one. Interactive menu, host scanning, `cut` and `sniff` modes,
 IPv4 and IPv6 — including the IPv6 that older tools cannot reach.
 
 For your own network and devices.
+
+### What you can do
+
+- See network devices with IP, MAC, name and vendor
+- Cut internet access for a specific device
+- Monitor a device's traffic
+- Works on IPv4 and IPv6 at the same time
+- On exit, restores caches, rules and forwarding
 
 ### Requirements
 
